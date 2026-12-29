@@ -13,7 +13,7 @@ I build automation systems and music-tech products that cut manual work and turn
 Music-rights workflow for creating split sheets, collecting signatures, validating ownership percentages, and delivering final PDF records — in the browser and as a Windows VST3 / standalone client.
 
 - **Live:** [splitsheetstudio.com](https://splitsheetstudio.com) · [app.splitsheetstudio.com](https://app.splitsheetstudio.com)
-- **Code:** Private codebase available on request
+- **Repo:** [split-sheet-studio](https://github.com/iamMichaelSmith/split-sheet-studio)
 - **Stack:** Node.js, Express, PostgreSQL, Redis, AWS (ECS, RDS, S3, SES), JUCE / VST3
 
 ### [Miracle Method Inventory](https://github.com/iamMichaelSmith/MiracleMethodInventory)
