@@ -54,4 +54,5 @@ Local-first web app that analyzes audio and generates sync-ready metadata (genre
 ## Contact
 
 - Website: [blakmarigold.com](https://www.blakmarigold.com)
+- Email: [contact@blakmarigold.com](mailto:contact@blakmarigold.com)
 - GitHub: [iamMichaelSmith](https://github.com/iamMichaelSmith)
